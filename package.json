@@ -1,0 +1,48 @@
+{
+  "name": "godesk-mcp",
+  "version": "0.2.1",
+  "description": "Tenvo MCP server - give an AI agent (Claude / Cursor / any MCP client) secure, cross-platform control of your machine fleet through Tenvo's relay, with per-call approval and an audit log.",
+  "type": "module",
+  "bin": {
+    "godesk-mcp": "index.mjs"
+  },
+  "main": "index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "remote-desktop",
+    "godesk",
+    "fleet",
+    "agent",
+    "claude",
+    "cursor",
+    "tenvo",
+    "remote-access",
+    "ai-agent"
+  ],
+  "license": "AGPL-3.0",
+  "homepage": "https://tenvoai.com/ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GoDeskFlow/tenvo-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GoDeskFlow/tenvo-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  }
+}

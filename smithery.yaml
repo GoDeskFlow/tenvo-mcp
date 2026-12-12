@@ -1,0 +1,27 @@
+# Smithery: https://smithery.ai/docs/build/project-config
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - brokerToken
+    properties:
+      brokerUrl:
+        type: string
+        default: http://127.0.0.1:7700
+        description: Local broker address from the Tenvo client (Settings -> AI Control).
+      brokerToken:
+        type: string
+        description: Pairing token from the Tenvo client (Settings -> AI Control).
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', 'godesk-mcp'],
+      env: {
+        GODESK_BROKER_URL: config.brokerUrl,
+        GODESK_BROKER_TOKEN: config.brokerToken
+      }
+    })
+  exampleConfig:
+    brokerUrl: http://127.0.0.1:7700
+    brokerToken: paste-the-pairing-token-here

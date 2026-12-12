@@ -1,0 +1,14 @@
+{
+  "//": "Cursor: ~/.cursor/mcp.json — or Settings -> MCP -> Add new MCP server.",
+  "//token": "Get GODESK_BROKER_TOKEN from the Tenvo client: Settings -> AI Control.",
+  "mcpServers": {
+    "godesk": {
+      "command": "npx",
+      "args": ["-y", "godesk-mcp"],
+      "env": {
+        "GODESK_BROKER_URL": "http://127.0.0.1:7700",
+        "GODESK_BROKER_TOKEN": "paste-the-pairing-token-here"
+      }
+    }
+  }
+}
