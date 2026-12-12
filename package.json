@@ -1,6 +1,7 @@
 {
   "name": "godesk-mcp",
-  "version": "0.2.1",
+  "mcpName": "io.github.GoDeskFlow/tenvo-mcp",
+  "version": "0.2.2",
   "description": "Tenvo MCP server - give an AI agent (Claude / Cursor / any MCP client) secure, cross-platform control of your machine fleet through Tenvo's relay, with per-call approval and an audit log.",
   "type": "module",
   "bin": {
